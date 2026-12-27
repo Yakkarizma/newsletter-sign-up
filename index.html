@@ -9,7 +9,7 @@
 <body>
 
     <div class="container">
-        <div class="hero">
+        <div class="hero ">
 
             <section class="content">
 
@@ -34,9 +34,13 @@
                 </ul>
 
                 <form class="newsletter-form">
-                    <label for="email">Email address</label>
+                    <div class="labels">
+                        <label for="email">Email address</label>
+                        <label for="email" class="error-message invisible">Valid email required</label>
+                    </div>
+                    
                     <input type="email" id="email" name="email" placeholder="email@company.com" style="margin-bottom: 10px;">
-                    <button type="submit" class="button">Subscribe to monthly newsletter</button>
+                    <button type="submit" class="button hero-btn">Subscribe to monthly newsletter</button>
                 </form>
 
             </section>
@@ -48,6 +52,15 @@
                 </picture>
             </section>
 
+        </div>
+
+        <div class="success-container invisible">
+            <section class="success-content">
+                <img src="assets/images/icon-success.svg" style="margin-bottom: 25px;">
+                <h1 style="margin-bottom: 15px; ">Thanks for subscribing!</h1>
+                <p style="margin-bottom: 30px; line-height: 1.5rem;">A confirmation email has been sent to <span>ash@loremcompany.com.</span>  please open it and click the button inside to confirm your subscription.</p>
+                <button class="button success-btn" style="width: 100%;">Dismiss Message</button>
+            </section>
         </div>
     </div>
 

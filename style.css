@@ -85,14 +85,30 @@ label{
 #email{
     padding: 15px 20px;
     font-size: 18px;
-    font-weight: 500px;
+    font-weight: 500;
     font-family: inherit;
     border: 0.5px solid var(--Blue-800);
     border-radius: 10px;
 }
 
+#email.error{
+    border: 1px solid var(--Red);
+    color: var(--Red);
+}
+
 #email:hover{
     cursor: pointer;
+}
+
+.labels{
+    display: flex;
+    justify-content: space-between;
+}
+
+.error-message{
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--Red);
 }
 
 .button{
@@ -112,21 +128,22 @@ label{
     background-color: var(--Red);
 }
 
-@media(max-width:1000px){
-    .hero{
-        padding: 0px;
-        flex-direction: column;
-    }
-
-    .content{
-        margin: 20px;
-        z-index: 1;
-    }
-
-    .content-image{
-        z-index: -1;
-    }
+.success-container{
+    width: 500px;
+    height: auto;
+    padding: 50px;
+    border-radius: 35px;
+    background-color: var(--White);
 }
+
+.invisible{
+    display:none;
+}
+
+.visible{
+    display: block;
+}
+
 
 @media(max-width:500px){
     .container{
@@ -136,9 +153,11 @@ label{
     }
 
     .hero{
-        height: 100vh;
-        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
         border-radius: 0;
+        padding: 0;
     }
 
     .content{
@@ -160,5 +179,19 @@ label{
 
     li{
         margin-bottom: 30px;
+    }
+
+    .success-container{
+        width: auto;
+        padding: 30px;
+        min-height: 100vh;
+        border-radius: 0;
+    }
+
+    .success-container:not(.invisible){
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
     }
 }
