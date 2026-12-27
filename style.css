@@ -21,6 +21,93 @@ body{
 }
 
 h1{
+    font-size: 3.5rem;
     font-weight: 700;
     color: var(--Blue-800);
+}
+
+li{
+    list-style: none;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+span{
+    font-weight: 500;
+    color: var(--Blue-800);
+}
+
+label{
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--Blue-800);
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--Blue-700);
+}
+
+.hero{
+    background-color: var(--White);
+    display: flex;
+    height: auto;
+    width: 900px;
+    border-radius: 35px;
+    padding: 20px;
+}
+
+.content{
+    width: 600px;
+    margin: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+
+.content-image{
+    width: 400px;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#email{
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: 500px;
+    font-family: inherit;
+    border: 0.5px solid var(--Blue-800);
+    border-radius: 10px;
+}
+
+#email:hover{
+    cursor: pointer;
+}
+
+.button{
+    background-color: var(--Blue-800);
+    color: var(--White);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.button:hover{
+    cursor: pointer;
+    background-color: var(--Red);
 }
